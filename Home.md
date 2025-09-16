@@ -64,23 +64,18 @@ Open each HTML in a modern browser (JavaScript enabled).</p>
 <p><strong>What:</strong> Subject moved during 3D acquisition → blur and/or ghost replicas along PE.<br>
 <strong>Spot:</strong> Blurred cortical ribbon; duplicated skull/brain edges repeating in PE direction.<br>
 <strong>Why it matters:</strong> Biases thickness/volume; can force <strong>Exclude</strong> if severe.<br>
-<strong>See also:</strong> <a href="https://mriquestions.com/motion-artifacts.html">Motion artifacts — MRIQuestions</a></p>
+<strong>See also:</strong> <a href="https://mriquestions.com/motion-related-artifacts.html">Motion artifacts — MRIQuestions</a></p>
 <h3>Eye spillover through PE axis</h3>
 <p><strong>What:</strong> Eyeball motion/pulsation leaks signal into the brain along PE.<br>
 <strong>Spot:</strong> Bright/ghosted anterior artifacts aligned with PE; often mitigated by choosing LR PE, but still visible.<br>
 <strong>Why:</strong> Can mimic or obscure frontal cortex.<br>
-<strong>See also:</strong> <a href="https://mriquestions.com/which-direction-pe.html">Phase-encode choice &amp; eye ghosts — MRIQuestions</a></p>
 <h3>Non-eye spillover through PE axis</h3>
 <p><strong>What:</strong> Vessel/CSF pulsation ghosts in PE.<br>
 <strong>Spot:</strong> Repeating, dim vessel-shaped replicas near arteries/CSF spaces.<br>
 <strong>Why:</strong> Structured ghosts can corrupt segmentation.<br>
-<strong>See also:</strong> <a href="https://mriquestions.com/flow-ghosts.html">Flow/pulsation artifacts — MRIQuestions</a></p>
-<h3>Coil failure</h3>
 <p><strong>What:</strong> Defective/decoupled receive coil element(s).<br>
 <strong>Spot:</strong> Asymmetric intensity drop-outs, streaks/banding, or mottled SNR unrelated to smooth B1 bias.<br>
 <strong>Why:</strong> Non-uniform signal → unreliable morphometrics → usually <strong>Exclude</strong>.<br>
-<strong>See also:</strong> <a href="https://mriquestions.com/rf-coils-intro.html">Coil artifacts overview — MRIQuestions</a></p>
-<h3>Global noise</h3>
 <p><strong>What:</strong> Elevated random speckle throughout the volume (low SNR).<br>
 <strong>Spot:</strong> Grainy texture across WM/GM and background.<br>
 <strong>Why:</strong> Degrades tissue contrast; unstable segmentation.</p>
@@ -97,7 +92,7 @@ Open each HTML in a modern browser (JavaScript enabled).</p>
 <p><strong>What:</strong> FoV too small → <strong>aliasing</strong> copies anatomy onto opposite side (“fold-over”).<br>
 <strong>Spot:</strong> Scalp/face/neck folded onto the brain.<br>
 <strong>Why:</strong> Overlaps cortex → segmentation failure → typically <strong>Exclude</strong> if overlapping brain.<br>
-<strong>See also:</strong> <a href="https://radiopaedia.org/articles/aliasing-artifact-mri">Aliasing (wrap-around) — Radiopaedia</a></p>
+<strong>See also:</strong> <a href="https://radiopaedia.org/articles/aliasing-on-mri?lang=us">Aliasing (wrap-around) — Radiopaedia</a></p>
 <h3>Aliasing ghosts</h3>
 <p><strong>What:</strong> Repeated, shifted copies of anatomy from under-sampling/instability (distinct from simple wrap-around).<br>
 <strong>Spot:</strong> Dim, periodically spaced duplicates along PE, sometimes only in background.<br>
