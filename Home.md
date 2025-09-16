@@ -52,14 +52,12 @@ Open each HTML in a modern browser (JavaScript enabled).</p>
 </li>
 </ul>
 <hr>
-<h2>4) Artifact checklist — plain-English descriptions + how to spot</h2>
-<blockquote>
+<h2>4) Artifact checklist — descriptions + how to spot</h2>
 <p>Rule of thumb:<br>
 • Ghosts/replicas typically propagate <strong>along the PE direction</strong>.<br>
 • Motion → blur/duplicated edges.<br>
 • Bias field → smooth, large-scale shading.<br>
 • Zipper/RF noise → thin bright line(s) traversing the image/background.</p>
-</blockquote>
 <h3>Head motion artifacts</h3>
 <p><strong>What:</strong> Subject moved during 3D acquisition → blur and/or ghost replicas along PE.<br>
 <strong>Spot:</strong> Blurred cortical ribbon; duplicated skull/brain edges repeating in PE direction.<br>
