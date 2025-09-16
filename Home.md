@@ -67,6 +67,7 @@ Open each HTML in a modern browser (JavaScript enabled).</p>
 <p><strong>What:</strong> Eyeball motion/pulsation leaks signal into the brain along PE.<br>
 <strong>Spot:</strong> Bright/ghosted anterior artifacts aligned with PE; often mitigated by choosing LR PE, but still visible.<br>
 <strong>Why:</strong> Can mimic or obscure frontal cortex.<br>
+<strong>See also:</strong> <a href="https://mriquestions.com/ghosting.html">Ghosting — MRIQuestions</a></p>
 <h3>Non-eye spillover through PE axis</h3>
 <p><strong>What:</strong> Vessel/CSF pulsation ghosts in PE.<br>
 <strong>Spot:</strong> Repeating, dim vessel-shaped replicas near arteries/CSF spaces.<br>
