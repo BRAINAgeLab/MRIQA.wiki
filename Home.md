@@ -198,7 +198,7 @@ Other | Describe clearly; judge by impact on segmentation/metrics
 
 
 <hr>
-<h2>9) Reference links (examples &amp; background)</h2>
+<h2>9) Reference links (examples &amp; background) - Some need fixing</h2>
 <ul>
 <li>
 <p>MRIQC: <a href="https://mriqc.readthedocs.io/">User docs</a>, <a href="https://www.nipreps.org/mriqc/">NiPreps MRIQC</a></p>
