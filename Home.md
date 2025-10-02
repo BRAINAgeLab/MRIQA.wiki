@@ -243,4 +243,3 @@ Other | Describe clearly; judge by impact on segmentation/metrics
 <li>
 <p><strong>Download</strong> the rating <code>.json</code>, rename with subject/session, and store it next to the HTML.</p>
 </li>
-</ol></body></html># MRIQC Visual QA Guide (MP-RAGE T1w) — GitHub Wiki Export
