@@ -26,7 +26,7 @@ Open each HTML in a modern browser (JavaScript enabled).</p>
 <p><strong>Exclude</strong> — Non-diagnostic. Major motion/ghosting, wrap-around overlapping cortex, coil failure, or severe noise/bias that impairs GM/WM delineation.</p>
 </li>
 <li>
-<p><strong>Poor</strong> — Use with caution. Artifacts likely bias morphometry (e.g., cortical thickness/volumes) or brain-age estimates.</p>
+<p><strong>Poor</strong> — Use with caution. Artifacts likely bias morphometry (e.g., cortical thickness/volumes) or brain age estimates.</p>
 </li>
 <li>
 <p><strong>Acceptable</strong> — Minor artifacts unlikely to bias downstream metrics.</p>
