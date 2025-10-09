@@ -3,7 +3,7 @@
 <hr>
 <h2>1) Open the reports</h2>
 <p><strong>Path:</strong><br>
-<code>/orange/jjtanner/imagingData/jjtanner/proact/derivatives/mriqc</code></p>
+<code>/orange/jjtanner/imagingData/proact_mriqc</code></p>
 <p>Typical filenames: <code>sub-&lt;ID&gt;_T1w.html</code> (sometimes under <code>sub-&lt;ID&gt;/anat/</code>).<br>
 Open each HTML in a modern browser (JavaScript enabled).</p>
 <hr>
