@@ -1,4 +1,4 @@
-<html><head></head><body><h1>MRIQC Visual QA Guide (MP-RAGE T1w) — GitHub Wiki Export</h1>
+<html><head></head><body><h1>MRIQC Visual QA Guide (MP-RAGE T1w)</h1>
 <strong>Goal:</strong> Visually rate MP-RAGE T1-weighted scans and flag artifacts using the MRIQC HTML rating widget.</p>
 <hr>
 <h2>1) Open the reports</h2>
